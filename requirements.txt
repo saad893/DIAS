@@ -1,0 +1,17 @@
+# DIAS — Desktop Intelligence & Automation System
+# Author: Syed Saad
+# Install with: pip install -r requirements.txt
+
+# Core system monitoring
+psutil>=5.9.0
+
+# File system watching
+watchdog>=3.0.0
+
+# GUI Framework (Qt6)
+PySide6>=6.6.0
+
+# Windows-only active window tracking (uncomment on Windows):
+# pywin32>=306
+
+# Linux: sudo apt install xdotool
